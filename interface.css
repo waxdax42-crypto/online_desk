@@ -1,0 +1,93 @@
+body{
+	display: flex;
+	background-image: url(bg.jpg);
+	backdrop-filter: blur(30px);
+	background-size: cover;
+	min-height: 100vh;
+	background-attachment: fixed;
+	align-items: top;
+	justify-content: center; 
+	
+}
+
+
+.main{
+	display: flex;
+	flex-direction: column;
+	margin-top: 180px;
+	border-radius: 20px;
+	width: 300px;
+	align-items: center;
+	justify-content: flex-start;
+	background-color: transparent;
+	
+}
+
+.first img{
+	padding: 10px;
+	object-fit: cover;
+	width: 150px;
+	height: 150px;
+	border-radius: 50%;
+	box-shadow: inset;
+	
+
+}
+
+.in{
+	font-family: calibri;
+	font-weight: bolder;
+	font-size: 20px;
+}
+
+.pass{
+	all: unset;
+	background-color: transparent;
+	border-color: 1px solid white;
+	border-radius: 8px;
+	font-size: 16px;
+	
+}
+
+button{
+	all: unset;
+	display: flex;
+	background: rgba(211, 211, 211, 0.5);
+	margin-top: 30px;
+	box-shadow: 10px;
+	border-radius: 8px;
+	width: 80px;
+	align-items: center;
+	justify-content: center; 
+	font-family: calibri;
+	font-weight: 200;
+	font-size: 20px;
+	
+}
+button:hover{
+		background: rgba(211, 211, 211, 1);
+		font-weight: bolder;
+}
+
+.settings {
+
+	margin-top: 110px;
+	object-fit: cover;
+	border-radius: 40%;
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.
